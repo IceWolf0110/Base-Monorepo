@@ -5,7 +5,8 @@ const nextConfig: NextConfig = {
   agentRules: false,
   experimental: {
     agentUpgrade: false
-  }
+  },
+  allowedDevOrigins: ['*'],
 }
 
 export default nextConfig
