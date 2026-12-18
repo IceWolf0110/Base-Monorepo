@@ -4,93 +4,118 @@
     "label": "Turbo: Build",
     "command": "toolbox",
     "args": [
-      "run",
-      "--container",
-      "node-env",
-      "pnpm",
-      "exec",
-      "turbo",
-      "run",
-      "build"
+      "run", "--container", "node-env",
+      "pnpm", "exec", "turbo", "run", "build"
     ],
     "cwd": "$ZED_WORKTREE_ROOT",
+    "shell": "system",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
     "save": "all"
   },
   {
     "label": "Turbo: Lint",
     "command": "toolbox",
     "args": [
-      "run",
-      "--container",
-      "node-env",
-      "pnpm",
-      "exec",
-      "turbo",
-      "run",
-      "lint"
+      "run", "--container", "node-env",
+      "pnpm", "exec", "turbo", "run", "lint"
     ],
     "cwd": "$ZED_WORKTREE_ROOT",
+    "shell": "system",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
     "save": "all"
   },
   {
     "label": "Turbo: Format",
     "command": "toolbox",
     "args": [
-      "run",
-      "--container",
-      "node-env",
-      "pnpm",
-      "exec",
-      "turbo",
-      "run",
-      "format"
+      "run", "--container", "node-env",
+      "pnpm", "exec", "turbo", "run", "format"
     ],
     "cwd": "$ZED_WORKTREE_ROOT",
+    "shell": "system",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
     "save": "all"
   },
   {
     "label": "Turbo: Typecheck",
     "command": "toolbox",
     "args": [
-      "run",
-      "--container",
-      "node-env",
-      "pnpm",
-      "exec",
-      "turbo",
-      "run",
-      "typecheck"
+      "run", "--container", "node-env",
+      "pnpm", "exec", "turbo", "run", "typecheck"
     ],
     "cwd": "$ZED_WORKTREE_ROOT",
+    "shell": "system",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
     "save": "all"
   },
   {
     "label": "Turbo: Dev",
     "command": "toolbox",
     "args": [
-      "run",
-      "--container",
-      "node-env",
-      "pnpm",
-      "exec",
-      "turbo",
-      "run",
-      "dev"
+      "run", "--container", "node-env",
+      "pnpm", "exec", "turbo", "run", "dev"
     ],
     "cwd": "$ZED_WORKTREE_ROOT",
-    "save": "all",
+    "shell": "system",
     "use_new_terminal": false,
-    "allow_concurrent_runs": true
+    "allow_concurrent_runs": true,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
+    "save": "all"
+  },
+  {
+    "label": "Packages: Update",
+    "command": "toolbox",
+    "args": [
+      "run", "--container", "node-env",
+      "pnpm", "update", "--recursive"
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "shell": "system",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
+    "save": "all"
   },
   {
     "label": "Toolbx: Enter node-env",
     "command": "toolbox",
     "args": [
-      "enter",
-      "node-env"
+      "enter", "node-env"
     ],
     "cwd": "$ZED_WORKTREE_ROOT",
+    "shell": "system",
     "use_new_terminal": true,
-    "allow_concurrent_runs": true
+    "allow_concurrent_runs": true,
+    "reveal": "always",
+    "hide": "never",
+    "show_summary": true,
+    "show_command": true,
+    "save": "none"
   }
 ]
