@@ -4,9 +4,9 @@ const nextConfig: NextConfig = {
   transpilePackages: ["@workspace/ui"],
   agentRules: false,
   experimental: {
-    agentUpgrade: false
+    agentUpgrade: false,
   },
-  allowedDevOrigins: ['*'],
+  allowedDevOrigins: ["*"],
 }
 
 export default nextConfig
