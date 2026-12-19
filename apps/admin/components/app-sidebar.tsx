@@ -136,7 +136,7 @@ const data = {
         },
       ],
     },
-  ]
+  ],
   // projects: [
   //   {
   //     name: "Design Engineering",
